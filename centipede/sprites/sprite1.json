@@ -1,0 +1,324 @@
+{
+	"image": "sprite1.png",
+	"frameWidth": 16,
+	"frameHeight": 16,
+	"centerx": 8,
+	"centery": 8,
+	"frameRate": 12,
+	"frames": {
+		"mushroom_1": {
+			"x": 0,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_2": {
+			"x": 16,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_3": {
+			"x": 32,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_4": {
+			"x": 48,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_poisoned_1": {
+			"x": 64,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_poisoned_2": {
+			"x": 80,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_poisoned_3": {
+			"x": 96,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"mushroom_poisoned_4": {
+			"x": 112,
+			"y": 0,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"centipede_head_1": {
+			"x": 0,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"centipede_head_2": {
+			"x": 16,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"centipede_body_1": {
+			"x": 32,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"centipede_body_2": {
+			"x": 48,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"ship_idle": {
+			"x": 64,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"shot": {
+			"x": 80,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"background": {
+			"x": 96,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_16": {
+			"x": 112,
+			"y": 16,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_17": {
+			"x": 0,
+			"y": 32,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_18": {
+			"x": 16,
+			"y": 32,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_25": {
+			"x": 0,
+			"y": 48,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_26": {
+			"x": 16,
+			"y": 48,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_33": {
+			"x": 0,
+			"y": 64,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_34": {
+			"x": 16,
+			"y": 64,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_41": {
+			"x": 0,
+			"y": 80,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_42": {
+			"x": 16,
+			"y": 80,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_49": {
+			"x": 0,
+			"y": 96,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_50": {
+			"x": 16,
+			"y": 96,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_57": {
+			"x": 0,
+			"y": 112,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"frame_58": {
+			"x": 16,
+			"y": 112,
+			"width": 16,
+			"height": 16,
+			"centerx": 8,
+			"centery": 8
+		},
+		"bg": {
+			"x": 32,
+			"y": 32,
+			"width": 96,
+			"height": 96,
+			"centerx": 0,
+			"centery": 0
+		}
+	},
+	"sequences": {
+		"mushroom_1": {
+			"frames": [
+				"mushroom_1"
+			],
+			"frameRate": 12
+		},
+		"mushroom_2": {
+			"frames": [
+				"mushroom_2"
+			],
+			"frameRate": 12
+		},
+		"mushroom_3": {
+			"frames": [
+				"mushroom_3"
+			],
+			"frameRate": 12
+		},
+		"mushroom_4": {
+			"frames": [
+				"mushroom_4"
+			],
+			"frameRate": 12
+		},
+		"mushroom_poisoned_1": {
+			"frames": [
+				"mushroom_poisoned_1"
+			],
+			"frameRate": 12
+		},
+		"mushroom_poisoned_2": {
+			"frames": [
+				"mushroom_poisoned_2"
+			],
+			"frameRate": 12
+		},
+		"mushroom_poisoned_3": {
+			"frames": [
+				"mushroom_poisoned_3"
+			],
+			"frameRate": 12
+		},
+		"mushroom_poisoned_4": {
+			"frames": [
+				"mushroom_poisoned_4"
+			],
+			"frameRate": 12
+		},
+		"centipede_head": {
+			"frames": [
+				"centipede_head_1",
+				"centipede_head_2"
+			],
+			"frameRate": 12
+		},
+		"centipede_body": {
+			"frames": [
+				"centipede_body_1",
+				"centipede_body_2"
+			],
+			"frameRate": 12
+		},
+		"ship_idle": {
+			"frames": [
+				"ship_idle"
+			],
+			"frameRate": 12
+		},
+		"shot": {
+			"frames": [
+				"shot"
+			],
+			"frameRate": 12
+		},
+		"background": {
+			"frames": [
+				"background"
+			],
+			"frameRate": 12
+		}
+	}
+}
