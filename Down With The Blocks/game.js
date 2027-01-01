@@ -127,14 +127,14 @@ gameClass.prototype.dropBlocks = function(callback){
 	}
 
 	// drop them by reducing the offset at an accelerating rate
-	this.dropInterval = setInterval(function(){
+	var interval = this.dropInterval = setInterval(function(){
 		for(n = 0; n < me.blocks.length; n++){
 			me.blocks[n].offset.y += increment;
 		}
 		tally += increment;
 		increment *= 1.5;
 		if(tally >= 1){
-			clearInterval(me.dropInterval);
+			clearInterval(interval);
 			for(n = 0; n < me.blocks.length; n++){
 				me.blocks[n].offset.y -= tally;
 				me.blocks[n].offset.y ++;
